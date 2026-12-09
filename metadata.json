@@ -1,0 +1,6 @@
+{
+  "name": "SEMPATIN",
+  "description": "Multi-provider AI Agent Workspace with Context Memory Manager, Incoming Webhook Agent, AI Suggestion Engine, Agentic Workflow Orchestrator, Batch Refactor Reasoning Panels, Dependency Relationship Map, Prompt Chain Editor, and Real-Time Observability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

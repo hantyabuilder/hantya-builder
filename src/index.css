@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-spin-slow: spin 3s linear infinite;
+}
+
+@layer base {
+  html {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  :root {
+    --theme-background: #050505;
+    --theme-foreground: #ffffff;
+    --theme-border: rgba(39, 39, 42, 0.6);
+    --theme-accent: #6366f1;
+    --theme-accent-foreground: #ffffff;
+    --theme-terminal-bg: #030303;
+    --theme-terminal-fg: #e2e8f0;
+    --theme-terminal-cursor: #6366f1;
+    --theme-artifact-bg: #080808;
+    --theme-artifact-header: #0a0a0a;
+  }
+}

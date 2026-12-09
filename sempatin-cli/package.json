@@ -1,0 +1,23 @@
+{
+  "name": "sempatin-cli",
+  "version": "1.0.0",
+  "description": "Standalone Professional AI Agent Orchestrator and CLI powered by Commander.js and Google Gemini / Llama.cpp",
+  "type": "module",
+  "bin": {
+    "sempatin-cli": "./bin/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node bin/cli.js"
+  },
+  "dependencies": {
+    "@google/genai": "^2.4.0",
+    "chalk": "^6.0.0",
+    "commander": "^13.1.0",
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "typescript": "~5.8.2"
+  }
+}

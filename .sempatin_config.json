@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "langGraphEnabled": true,
+  "swarmEnabled": true,
+  "approvalGateEnabled": false,
+  "linterAutoScan": true,
+  "defaultPersona": "Coder",
+  "initializedAt": "2026-08-02T13:35:51.827Z"
+}
